@@ -1,0 +1,16 @@
+[project]
+name = "bucci-dash-api"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "fastapi[standard]>=0.165.2",
+    "alembic>=1.18.0",
+    "pydantic-settings>=2.12.0",
+    "sqlalchemy>=2.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.0",
+    "pytest>=8.0.0",
+]
