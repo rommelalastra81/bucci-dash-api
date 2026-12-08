@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 
-from src.app.api.router import api_router
-from src.app.core.config import get_settings
+from app.api.router import api_router
+from app.core.config import get_settings
 
 
 settings = get_settings()
